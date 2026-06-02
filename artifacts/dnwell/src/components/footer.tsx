@@ -37,7 +37,7 @@ export function Footer() {
             <ul className="space-y-4 text-secondary-foreground/80">
               <li>38 De Beer Street, Braamfontein, Johannesburg</li>
               <li>072 176 0247</li>
-              <li>info@dunwellyouthpriority.co.za</li>
+              <li>admin@dunwellyouthpriority.co.za</li>
             </ul>
           </div>
 

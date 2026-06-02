@@ -1,6 +1,6 @@
 import donationPacks from "@assets/aa1_1780420276262.jpeg";
 import communityEvent from "@assets/aa2_1780420276264.jpeg";
-import { BookOpen, Users, Heart, Handshake, Package, ShieldCheck } from "lucide-react";
+import { BookOpen, Users, Handshake, Package, ShieldCheck, MapPin, FileText, Calendar, Globe, Target, Banknote } from "lucide-react";
 
 const scholarPrograms = [
   "Personal Hygiene & Self Care",
@@ -60,6 +60,29 @@ export default function About() {
                 As a non-profit clinical and mental wellness centre in the heart of Braamfontein, we deliver specialised care that respects the autonomy of youth. Every aspect of Dnwell — from our pricing to our clinical methodology — is designed from the ground up for the youth we serve.
               </p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Org Registration Details */}
+      <section className="bg-background py-16 border-t border-border/50">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+            {[
+              { icon: <FileText className="w-5 h-5 text-primary" />, label: "NPO Registration", value: "334-370-NPO" },
+              { icon: <FileText className="w-5 h-5 text-primary" />, label: "NPC Registration", value: "2025/638596/08" },
+              { icon: <Calendar className="w-5 h-5 text-primary" />, label: "Founding Year", value: "2022" },
+              { icon: <MapPin className="w-5 h-5 text-primary" />, label: "Headquarters", value: "Braamfontein, Johannesburg" },
+              { icon: <Globe className="w-5 h-5 text-primary" />, label: "Coverage", value: "Gauteng Province, South Africa" },
+            ].map(({ icon, label, value }) => (
+              <div key={label} className="bg-card border border-border rounded-xl p-5 flex flex-col gap-2" data-testid={`card-org-${label.toLowerCase().replace(/\s/g, "-")}`}>
+                <div className="flex items-center gap-2 text-foreground/50 text-xs font-semibold uppercase tracking-wider">
+                  {icon}
+                  {label}
+                </div>
+                <p className="text-sm font-semibold text-foreground leading-snug">{value}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -213,6 +236,147 @@ export default function About() {
           <p className="text-center text-sm text-foreground/50 mt-6">
             Dnwell team and community members during a donation and outreach event, Johannesburg.
           </p>
+        </div>
+      </section>
+
+      {/* Target Audience */}
+      <section className="bg-background py-24 md:py-28 border-t border-border/50">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid lg:grid-cols-2 gap-16 items-start">
+            <div className="flex flex-col gap-6">
+              <span className="text-xs font-semibold tracking-widest text-primary uppercase">TARGET AUDIENCE</span>
+              <h2 className="text-4xl md:text-5xl font-serif text-foreground leading-tight">
+                All inclusive — we serve everyone.
+              </h2>
+              <p className="text-foreground/70 leading-relaxed">
+                Dnwell's services are designed to be accessible and welcoming to all people, with a particular focus on the communities most in need of support.
+              </p>
+            </div>
+            <div className="grid sm:grid-cols-2 gap-3">
+              {[
+                "Youth",
+                "Commercial Sex Workers",
+                "LGBTQI+",
+                "Women",
+                "Universities & Higher Education Students",
+                "Scholars",
+                "Peri-Urban Communities",
+                "Underprivileged Communities",
+                "Drug Abuse Highly Impacted Areas",
+                "Refugees",
+                "Orphanages",
+              ].map((audience) => (
+                <div
+                  key={audience}
+                  className="flex items-center gap-3 bg-card border border-border rounded-lg px-4 py-3"
+                  data-testid={`tag-audience-${audience.toLowerCase().replace(/[\s/+]/g, "-")}`}
+                >
+                  <Target className="w-4 h-4 text-primary flex-shrink-0" />
+                  <span className="text-sm font-medium text-foreground">{audience}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Team Structure */}
+      <section className="bg-secondary text-secondary-foreground py-24 md:py-28">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="flex flex-col items-center text-center max-w-2xl mx-auto mb-14">
+            <span className="text-xs font-semibold tracking-widest text-primary uppercase mb-4">TEAM STRUCTURE</span>
+            <h2 className="text-4xl md:text-5xl font-serif leading-tight">
+              Qualified professionals at every level.
+            </h2>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 max-w-5xl mx-auto mb-14">
+            {[
+              "Psychologists",
+              "Medical Doctors",
+              "Social Workers",
+              "Psychiatrists",
+              "Nurses",
+              "Counsellors",
+              "Peer Educators",
+              "Community Health Care Workers",
+              "Community Leaders",
+              "Volunteers",
+            ].map((role) => (
+              <div
+                key={role}
+                className="bg-secondary-foreground/5 border border-secondary-foreground/10 rounded-xl px-4 py-5 text-center flex flex-col items-center gap-2"
+                data-testid={`card-role-${role.toLowerCase().replace(/\s/g, "-")}`}
+              >
+                <div className="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center">
+                  <Users className="w-4 h-4 text-primary" />
+                </div>
+                <span className="text-sm font-medium text-secondary-foreground leading-snug">{role}</span>
+              </div>
+            ))}
+          </div>
+          {/* Volunteer CTA */}
+          <div className="max-w-2xl mx-auto bg-primary/10 border border-primary/20 rounded-2xl p-8 text-center">
+            <p className="text-lg font-semibold text-secondary-foreground mb-2">Interested in Volunteering?</p>
+            <p className="text-secondary-foreground/70 mb-6 text-sm">
+              Join our team and help make a difference in the lives of South African youth.
+            </p>
+            <div className="flex flex-wrap justify-center gap-4">
+              <a
+                href="mailto:admin@dunwellyouthpriority.co.za"
+                className="inline-flex items-center gap-2 bg-primary text-white rounded-full px-6 py-3 text-sm font-semibold hover:bg-primary/90 transition-colors"
+                data-testid="link-volunteer-email"
+              >
+                Email: admin@dunwellyouthpriority.co.za
+              </a>
+              <a
+                href="https://wa.me/27721760247"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-secondary-foreground/10 text-secondary-foreground border border-secondary-foreground/20 rounded-full px-6 py-3 text-sm font-semibold hover:bg-secondary-foreground/20 transition-colors"
+                data-testid="link-volunteer-whatsapp"
+              >
+                WhatsApp: 072 176 0247
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Funding Model */}
+      <section className="bg-background py-24 md:py-28 border-b border-border/50">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div className="flex flex-col gap-6">
+              <span className="text-xs font-semibold tracking-widest text-primary uppercase">FUNDING MODEL</span>
+              <h2 className="text-4xl md:text-5xl font-serif text-foreground leading-tight">
+                Sustainably funded for lasting impact.
+              </h2>
+              <p className="text-foreground/70 leading-relaxed">
+                Dnwell is supported through a diversified funding model that ensures long-term operational sustainability and community accountability.
+              </p>
+            </div>
+            <div className="flex flex-col gap-4">
+              {[
+                "Government Grants",
+                "CSI Funding",
+                "Local & Global Donors",
+                "Private Donors",
+                "Fundraising Events",
+              ].map((source, index) => (
+                <div
+                  key={source}
+                  className="flex items-center gap-5 bg-card border border-border rounded-xl px-6 py-4"
+                  data-testid={`card-funding-${source.toLowerCase().replace(/[\s&]/g, "-")}`}
+                >
+                  <span className="text-2xl font-serif font-bold text-primary/30 w-8 flex-shrink-0">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <Banknote className="w-5 h-5 text-primary flex-shrink-0" />
+                  <span className="text-foreground font-medium">{source}</span>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 

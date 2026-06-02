@@ -56,7 +56,7 @@ export default function Partners() {
     const body = encodeURIComponent(
       `Name: ${data.name}\nOrganisation: ${data.organisation}\nEmail: ${data.email}\nPhone: ${data.phone || "N/A"}\n\nMessage:\n${data.interest}`
     );
-    window.location.href = `mailto:info@dunwellyouthpriority.co.za?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:admin@dunwellyouthpriority.co.za?subject=${subject}&body=${body}`;
     setSubmitted(true);
     form.reset();
   }
@@ -308,8 +308,8 @@ export default function Partners() {
               <div className="bg-primary/5 border border-primary/20 rounded-xl p-4">
                 <p className="text-xs text-foreground/70 leading-relaxed">
                   Please use <strong>DONATION</strong> as your payment reference and email your proof of payment to{" "}
-                  <a href="mailto:info@dunwellyouthpriority.co.za" className="text-primary hover:underline" data-testid="link-email-pop">
-                    info@dunwellyouthpriority.co.za
+                  <a href="mailto:admin@dunwellyouthpriority.co.za" className="text-primary hover:underline" data-testid="link-email-pop">
+                    admin@dunwellyouthpriority.co.za
                   </a>
                 </p>
               </div>
@@ -354,7 +354,7 @@ export default function Partners() {
                 <input type="hidden" name="amount" value="100.00" />
                 <input type="hidden" name="item_name" value="Donation to Dnwell NPO" />
                 <input type="hidden" name="item_description" value="Supporting youth mental wellness in South Africa" />
-                <input type="hidden" name="email_address" value="info@dunwellyouthpriority.co.za" />
+                <input type="hidden" name="email_address" value="admin@dunwellyouthpriority.co.za" />
 
                 <Button
                   type="submit"
@@ -381,13 +381,13 @@ export default function Partners() {
           <h2 className="text-3xl md:text-4xl font-serif mb-4">Questions about partnering?</h2>
           <p className="text-secondary-foreground/70 mb-8">
             Reach our partnerships team directly at{" "}
-            <a href="mailto:info@dunwellyouthpriority.co.za" className="text-primary hover:underline font-medium" data-testid="link-email-cta">
-              info@dunwellyouthpriority.co.za
+            <a href="mailto:admin@dunwellyouthpriority.co.za" className="text-primary hover:underline font-medium" data-testid="link-email-cta">
+              admin@dunwellyouthpriority.co.za
             </a>{" "}
             or call <a href="tel:0721760247" className="text-primary hover:underline font-medium" data-testid="link-phone-cta">072 176 0247</a>.
           </p>
           <Button asChild className="rounded-full bg-primary text-white hover:bg-primary/90 h-12 px-10" data-testid="button-contact-cta">
-            <a href="mailto:info@dunwellyouthpriority.co.za">Get in Touch</a>
+            <a href="mailto:admin@dunwellyouthpriority.co.za">Get in Touch</a>
           </Button>
         </div>
       </section>
