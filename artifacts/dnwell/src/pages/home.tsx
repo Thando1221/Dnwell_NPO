@@ -1,6 +1,6 @@
 import { Link } from "wouter";
-import heroImage from "@assets/dnwell/hero-youth.jpg";
-import dnwellLogo from "@assets/dnwell/dnwell-logo.png";
+import coverImage from "@assets/ChatGPT_Image_Jun_1,_2026,_10_04_04_PM_1780395351195.png";
+import newLogo from "@assets/ChatGPT_Image_Jun_1,_2026,_08_40_53_PM_1780395361109.png";
 import { Button } from "@/components/ui/button";
 import { Brain, Heart, Users, Smartphone, BookOpen, GraduationCap, ArrowRight } from "lucide-react";
 
@@ -41,47 +41,35 @@ export default function Home() {
   return (
     <div className="flex flex-col w-full">
       {/* Hero Section */}
-      <section className="relative min-h-[90vh] bg-gradient-to-r from-[#1B2B4B] via-[#1B4A5A] to-[#4A6B3A] text-white flex items-center pt-20 pb-32">
-        <div className="absolute inset-0 overflow-hidden mix-blend-overlay opacity-30">
-           <img src={heroImage} alt="Youth group background" className="w-full h-full object-cover blur-sm" />
+      <section className="relative min-h-[90vh] text-white flex items-center pt-20 pb-32 overflow-hidden">
+        {/* Full bleed background image */}
+        <div className="absolute inset-0">
+          <img src={coverImage} alt="Dnwell youth in Johannesburg" className="w-full h-full object-cover object-center" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#1B2B4B]/85 via-[#1B2B4B]/60 to-transparent" />
         </div>
         
         <div className="container mx-auto px-4 md:px-6 relative z-10">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div className="max-w-2xl flex flex-col items-start gap-8">
+            <div className="inline-flex items-center gap-2 rounded-full border border-primary/50 bg-primary/10 backdrop-blur-sm px-4 py-1.5 text-xs font-semibold tracking-widest text-white uppercase">
+              <span>YOUTH-FOCUSED HEALTHCARE</span>
+            </div>
             
-            <div className="flex flex-col items-start gap-8 max-w-2xl">
-              <div className="inline-flex items-center gap-2 rounded-full border border-primary/50 bg-primary/10 px-4 py-1.5 text-xs font-semibold tracking-widest text-primary-foreground uppercase">
-                <span>⚕ YOUTH-FOCUSED HEALTHCARE</span>
-              </div>
-              
-              <div className="flex flex-col gap-2">
-                <h1 className="text-6xl md:text-7xl lg:text-[80px] font-serif leading-none">Your wellness,</h1>
-                <h1 className="text-6xl md:text-7xl lg:text-[80px] font-serif italic text-primary leading-none">our priority.</h1>
-              </div>
-
-              <p className="text-lg md:text-xl text-white/90 max-w-lg leading-relaxed">
-                Specialized clinical and mental health services designed for South African youth. Confidential, affordable, and culturally rooted care.
-              </p>
-
-              <div className="flex flex-wrap items-center gap-4 pt-4">
-                <Button asChild size="lg" className="rounded-full bg-primary text-white hover:bg-primary/90 h-14 px-8 text-base">
-                  <Link href="/services" data-testid="button-explore-services">Explore Services <ArrowRight className="ml-2 w-5 h-5" /></Link>
-                </Button>
-                <Button asChild size="lg" variant="secondary" className="rounded-full bg-[#1B2B4B] text-white hover:bg-[#1B2B4B]/90 h-14 px-8 border border-white/20 text-base">
-                  <Link href="/contact" data-testid="button-book-appointment-hero">Book Appointment</Link>
-                </Button>
-              </div>
+            <div className="flex flex-col gap-2">
+              <h1 className="text-6xl md:text-7xl lg:text-[80px] font-serif leading-none drop-shadow-lg">Your wellness,</h1>
+              <h1 className="text-6xl md:text-7xl lg:text-[80px] font-serif italic text-primary leading-none drop-shadow-lg">our priority.</h1>
             </div>
 
-            <div className="relative hidden lg:block h-[600px] w-full rounded-2xl overflow-hidden shadow-2xl">
-              <img src={heroImage} alt="Smiling South African youth group" className="w-full h-full object-cover" />
-              <div className="absolute bottom-8 left-8 bg-white text-foreground p-6 rounded-xl shadow-xl flex items-center gap-4">
-                <img src={dnwellLogo} alt="Dnwell" className="h-12 w-auto" />
-                <div className="flex flex-col">
-                  <span className="text-xl font-bold">Dnwell</span>
-                  <span className="text-[10px] font-semibold tracking-widest text-primary uppercase">YOUTH WELLNESS</span>
-                </div>
-              </div>
+            <p className="text-lg md:text-xl text-white/90 max-w-lg leading-relaxed drop-shadow">
+              Specialized clinical and mental health services designed for South African youth. Confidential, affordable, and culturally rooted care.
+            </p>
+
+            <div className="flex flex-wrap items-center gap-4 pt-4">
+              <Button asChild size="lg" className="rounded-full bg-primary text-white hover:bg-primary/90 h-14 px-8 text-base">
+                <Link href="/services" data-testid="button-explore-services">Explore Services <ArrowRight className="ml-2 w-5 h-5" /></Link>
+              </Button>
+              <Button asChild size="lg" variant="secondary" className="rounded-full bg-white/10 backdrop-blur-sm text-white hover:bg-white/20 h-14 px-8 border border-white/30 text-base">
+                <Link href="/contact" data-testid="button-book-appointment-hero">Book Appointment</Link>
+              </Button>
             </div>
 
           </div>

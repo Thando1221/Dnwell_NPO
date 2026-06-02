@@ -10,6 +10,7 @@ import Home from "@/pages/home";
 import Services from "@/pages/services";
 import About from "@/pages/about";
 import Impact from "@/pages/impact";
+import Partners from "@/pages/partners";
 import Contact from "@/pages/contact";
 import NotFound from "@/pages/not-found";
 
@@ -34,6 +35,7 @@ function Router() {
       <Route path="/services" component={Services} />
       <Route path="/about" component={About} />
       <Route path="/impact" component={Impact} />
+      <Route path="/partners" component={Partners} />
       <Route path="/contact" component={Contact} />
       <Route component={NotFound} />
     </Switch>
