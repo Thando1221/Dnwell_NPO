@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Dnwell Youth Wellness"
+version = "1.0.0"
+id = "artifacts/dnwell"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22685
+
+[services.development]
+run = "pnpm --filter @workspace/dnwell run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/dnwell", "run", "build" ]
+publicDir = "artifacts/dnwell/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22685"
+BASE_PATH = "/"
