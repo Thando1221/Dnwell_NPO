@@ -10,6 +10,7 @@ export function Navbar() {
     { label: "Services", href: "/services" },
     { label: "About", href: "/about" },
     { label: "Impact", href: "/impact" },
+    { label: "Gallery", href: "/gallery" },
     { label: "Partners", href: "/partners" },
     { label: "Contact", href: "/contact" },
   ];

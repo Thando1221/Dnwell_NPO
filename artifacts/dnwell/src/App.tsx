@@ -12,6 +12,7 @@ import About from "@/pages/about";
 import Impact from "@/pages/impact";
 import Partners from "@/pages/partners";
 import Contact from "@/pages/contact";
+import Gallery from "@/pages/gallery";
 import NotFound from "@/pages/not-found";
 
 const queryClient = new QueryClient();
@@ -37,6 +38,7 @@ function Router() {
       <Route path="/impact" component={Impact} />
       <Route path="/partners" component={Partners} />
       <Route path="/contact" component={Contact} />
+      <Route path="/gallery" component={Gallery} />
       <Route component={NotFound} />
     </Switch>
   );
