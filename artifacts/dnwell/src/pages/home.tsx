@@ -41,66 +41,75 @@ export default function Home() {
   return (
     <div className="flex flex-col w-full">
       {/* Hero Section */}
-      <section className="relative min-h-[90vh] text-white flex items-center pt-20 pb-32 overflow-hidden">
+      <section className="relative min-h-[85vh] md:min-h-[90vh] text-white flex items-center py-20 md:py-28 overflow-hidden">
         {/* Full bleed background image */}
         <div className="absolute inset-0">
-          <img src={coverImage} alt="Dnwell youth in Johannesburg" className="w-full h-full object-cover object-center" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#1B2B4B]/85 via-[#1B2B4B]/60 to-transparent" />
+          <img
+            src={coverImage}
+            alt="Dnwell youth in Johannesburg"
+            className="w-full h-full object-cover object-center"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#1B2B4B]/90 via-[#1B2B4B]/65 to-[#1B2B4B]/20" />
         </div>
         
         <div className="container mx-auto px-4 md:px-6 relative z-10">
-          <div className="max-w-2xl flex flex-col items-start gap-8">
-            <div className="flex flex-wrap items-center gap-3">
-              <div className="inline-flex items-center gap-2 rounded-full border border-primary/50 bg-primary/10 backdrop-blur-sm px-4 py-1.5 text-xs font-semibold tracking-widest text-white uppercase">
-                <span>YOUTH-FOCUSED HEALTHCARE</span>
+          <div className="max-w-xl lg:max-w-2xl flex flex-col items-start gap-6 md:gap-8">
+            <div className="flex flex-wrap items-center gap-2 md:gap-3">
+              <div className="inline-flex items-center rounded-full border border-primary/50 bg-primary/10 backdrop-blur-sm px-3 md:px-4 py-1 md:py-1.5 text-[10px] md:text-xs font-semibold tracking-widest text-white uppercase">
+                YOUTH-FOCUSED HEALTHCARE
               </div>
-              <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm px-4 py-1.5 text-xs font-semibold tracking-widest text-white/80 uppercase">
-                <span>NPO Reg: 334-370-NPO</span>
+              <div className="inline-flex items-center rounded-full border border-white/20 bg-white/10 backdrop-blur-sm px-3 md:px-4 py-1 md:py-1.5 text-[10px] md:text-xs font-semibold tracking-widest text-white/80 uppercase">
+                NPO Reg: 334-370-NPO
               </div>
             </div>
             
-            <div className="flex flex-col gap-2">
-              <h1 className="text-6xl md:text-7xl lg:text-[80px] font-serif leading-none drop-shadow-lg">Your wellness,</h1>
-              <h1 className="text-6xl md:text-7xl lg:text-[80px] font-serif italic text-primary leading-none drop-shadow-lg">our priority.</h1>
+            <div className="flex flex-col gap-1 md:gap-2">
+              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-[80px] font-serif leading-none drop-shadow-lg">
+                Your wellness,
+              </h1>
+              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-[80px] font-serif italic text-primary leading-none drop-shadow-lg">
+                our priority.
+              </h1>
             </div>
 
-            <p className="text-lg md:text-xl text-white/90 max-w-lg leading-relaxed drop-shadow">
+            <p className="text-base md:text-lg lg:text-xl text-white/90 max-w-md md:max-w-lg leading-relaxed drop-shadow">
               Specialized clinical and mental health services designed for South African youth. Confidential, affordable, and culturally rooted care.
             </p>
 
-            <div className="flex flex-wrap items-center gap-4 pt-4">
-              <Button asChild size="lg" className="rounded-full bg-primary text-white hover:bg-primary/90 h-14 px-8 text-base">
-                <Link href="/services" data-testid="button-explore-services">Explore Services <ArrowRight className="ml-2 w-5 h-5" /></Link>
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 w-full sm:w-auto pt-2">
+              <Button asChild size="lg" className="rounded-full bg-primary text-white hover:bg-primary/90 h-12 md:h-14 px-7 md:px-8 text-sm md:text-base">
+                <Link href="/services" data-testid="button-explore-services">
+                  Explore Services <ArrowRight className="ml-2 w-4 h-4 md:w-5 md:h-5" />
+                </Link>
               </Button>
-              <Button asChild size="lg" variant="secondary" className="rounded-full bg-white/10 backdrop-blur-sm text-white hover:bg-white/20 h-14 px-8 border border-white/30 text-base">
+              <Button asChild size="lg" variant="secondary" className="rounded-full bg-white/10 backdrop-blur-sm text-white hover:bg-white/20 h-12 md:h-14 px-7 md:px-8 border border-white/30 text-sm md:text-base">
                 <Link href="/contact" data-testid="button-book-appointment-hero">Book Appointment</Link>
               </Button>
             </div>
-
           </div>
         </div>
       </section>
 
       {/* Stats Strip */}
-      <section className="bg-[#1B2B4B] text-white py-16 border-t border-white/10 relative z-20">
+      <section className="bg-[#1B2B4B] text-white py-12 md:py-16 border-t border-white/10 relative z-20">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 divide-x divide-white/10">
-            <div className="flex flex-col items-center justify-center text-center px-4">
-              <span className="text-4xl md:text-5xl font-serif font-bold mb-2">21,000+</span>
-              <span className="text-sm text-white/70 uppercase tracking-widest font-medium">Youth served annually</span>
-            </div>
-            <div className="flex flex-col items-center justify-center text-center px-4">
-              <span className="text-4xl md:text-5xl font-serif font-bold mb-2">78%</span>
-              <span className="text-sm text-white/70 uppercase tracking-widest font-medium">Improvement in wellbeing</span>
-            </div>
-            <div className="flex flex-col items-center justify-center text-center px-4">
-              <span className="text-4xl md:text-5xl font-serif font-bold mb-2">200+</span>
-              <span className="text-sm text-white/70 uppercase tracking-widest font-medium">Outreach programs</span>
-            </div>
-            <div className="flex flex-col items-center justify-center text-center px-4">
-              <span className="text-4xl md:text-5xl font-serif font-bold mb-2">50</span>
-              <span className="text-sm text-white/70 uppercase tracking-widest font-medium">Communities reached</span>
-            </div>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-0">
+            {[
+              { value: "21,000+", label: "Youth served annually" },
+              { value: "78%", label: "Improvement in wellbeing" },
+              { value: "200+", label: "Outreach programs" },
+              { value: "50", label: "Communities reached" },
+            ].map((stat, i) => (
+              <div
+                key={i}
+                className={`flex flex-col items-center justify-center text-center px-4 py-2 ${
+                  i < 3 ? "md:border-r md:border-white/10" : ""
+                }`}
+              >
+                <span className="text-3xl sm:text-4xl md:text-5xl font-serif font-bold mb-2">{stat.value}</span>
+                <span className="text-xs md:text-sm text-white/70 uppercase tracking-widest font-medium">{stat.label}</span>
+              </div>
+            ))}
           </div>
         </div>
       </section>

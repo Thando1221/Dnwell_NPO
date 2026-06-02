@@ -43,16 +43,16 @@ export default function About() {
     <div className="flex flex-col w-full min-h-screen">
 
       {/* Story Section */}
-      <section className="bg-background py-24 md:py-32">
+      <section className="bg-background py-14 md:py-24 lg:py-32">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="grid lg:grid-cols-2 gap-16 items-start">
-            <div className="flex flex-col gap-6">
+          <div className="grid lg:grid-cols-2 gap-8 md:gap-16 items-start">
+            <div className="flex flex-col gap-4 md:gap-6">
               <span className="text-xs font-semibold tracking-widest text-primary uppercase">OUR STORY</span>
-              <h1 className="text-5xl md:text-6xl font-serif text-foreground leading-tight">
+              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif text-foreground leading-tight">
                 A safe space, built for young South Africans.
               </h1>
             </div>
-            <div className="flex flex-col gap-8 text-lg text-foreground/80 leading-relaxed lg:pt-12">
+            <div className="flex flex-col gap-5 md:gap-8 text-base md:text-lg text-foreground/80 leading-relaxed lg:pt-12">
               <p>
                 Dnwell was established in 2022 as a registered clinic with qualified healthcare workers. We exist to bridge a critical gap in South Africa's healthcare landscape — giving young people access to age-appropriate, confidential, and culturally rooted clinical support.
               </p>
