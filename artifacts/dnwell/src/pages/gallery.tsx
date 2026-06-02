@@ -126,21 +126,16 @@ export default function Gallery() {
                 key={cat}
                 onClick={() => setActive(cat)}
                 data-testid={`gallery-filter-${cat.toLowerCase().replace(/ /g, "-")}`}
-                className={`whitespace-nowrap rounded-full px-5 py-2 text-sm font-medium transition-colors flex-shrink-0 ${
+                className={`whitespace-nowrap rounded-full px-5 py-2 text-sm font-medium transition-all duration-200 flex-shrink-0 border ${
                   active === cat
-                    ? "bg-[#1a2744] text-white"
-                    : "bg-muted text-muted-foreground hover:bg-[#1a2744]/10 hover:text-[#1a2744]"
+                    ? "bg-[#1a2744] text-white border-[#1a2744] shadow-md"
+                    : "bg-white text-[#1a2744] border-[#1a2744]/30 hover:border-[#1a2744] hover:bg-[#1a2744]/5"
                 }`}
               >
                 {cat}
-                {cat === "All" && (
-                  <span className="ml-2 text-xs opacity-70">{items.length}</span>
-                )}
-                {cat !== "All" && (
-                  <span className="ml-2 text-xs opacity-70">
-                    {items.filter((i) => i.category === cat).length}
-                  </span>
-                )}
+                <span className="ml-2 text-xs opacity-60">
+                  {cat === "All" ? items.length : items.filter((i) => i.category === cat).length}
+                </span>
               </button>
             ))}
           </div>
