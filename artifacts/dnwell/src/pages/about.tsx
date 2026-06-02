@@ -380,6 +380,47 @@ export default function About() {
         </div>
       </section>
 
+      {/* Capacity Building Providers */}
+      <section className="bg-background py-24 md:py-28">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="flex flex-col items-center text-center max-w-2xl mx-auto mb-14">
+            <span className="text-xs font-semibold tracking-widest text-primary uppercase mb-4">CAPACITY BUILDING</span>
+            <h2 className="text-4xl md:text-5xl font-serif text-foreground leading-tight">
+              Trained and supported by leading institutions.
+            </h2>
+            <p className="mt-6 text-foreground/70 leading-relaxed">
+              Our team's capacity is continuously developed through partnerships with respected government bodies, universities, and professional organisations.
+            </p>
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-6xl mx-auto">
+            {[
+              { name: "Government: Knowledge Hub", type: "Government" },
+              { name: "National Department of Social Development", type: "Government" },
+              { name: "ISSUP", subtitle: "International Society of Substance Use Professionals", type: "International" },
+              { name: "SADAG", subtitle: "South African Depression & Anxiety Group", type: "NGO" },
+              { name: "Thebe Foundation: UJ Business School", type: "University" },
+              { name: "Wits University Campus Health", type: "University" },
+              { name: "City of Joburg: Social Development", type: "Government" },
+              { name: "ICQ", subtitle: "International Consortium on Quality in Substance Use Disorders Treatment", type: "International" },
+            ].map((provider) => (
+              <div
+                key={provider.name}
+                className="bg-card border border-border rounded-xl p-6 flex flex-col gap-3 hover:shadow-md transition-shadow"
+                data-testid={`card-provider-${provider.name.toLowerCase().replace(/[\s:,]/g, "-")}`}
+              >
+                <span className="text-[10px] font-bold uppercase tracking-widest text-primary bg-primary/10 rounded-full px-3 py-1 w-fit">
+                  {provider.type}
+                </span>
+                <p className="text-sm font-semibold text-foreground leading-snug">{provider.name}</p>
+                {provider.subtitle && (
+                  <p className="text-xs text-foreground/55 leading-relaxed">{provider.subtitle}</p>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Methodology Section */}
       <section className="bg-secondary text-secondary-foreground py-24 md:py-32">
         <div className="container mx-auto px-4 md:px-6">

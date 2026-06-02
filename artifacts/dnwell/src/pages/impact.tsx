@@ -49,7 +49,7 @@ export default function Impact() {
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 relative -mt-40 z-20">
             <div className="bg-white border border-border p-10 rounded-2xl shadow-xl flex flex-col items-center text-center">
-              <span className="text-5xl md:text-6xl font-serif font-bold text-secondary mb-4">15,000+</span>
+              <span className="text-5xl md:text-6xl font-serif font-bold text-secondary mb-4">21,000+</span>
               <span className="text-sm font-semibold tracking-wider text-primary uppercase">Youth served annually</span>
             </div>
             <div className="bg-white border border-border p-10 rounded-2xl shadow-xl flex flex-col items-center text-center">

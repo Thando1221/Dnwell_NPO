@@ -50,8 +50,13 @@ export default function Home() {
         
         <div className="container mx-auto px-4 md:px-6 relative z-10">
           <div className="max-w-2xl flex flex-col items-start gap-8">
-            <div className="inline-flex items-center gap-2 rounded-full border border-primary/50 bg-primary/10 backdrop-blur-sm px-4 py-1.5 text-xs font-semibold tracking-widest text-white uppercase">
-              <span>YOUTH-FOCUSED HEALTHCARE</span>
+            <div className="flex flex-wrap items-center gap-3">
+              <div className="inline-flex items-center gap-2 rounded-full border border-primary/50 bg-primary/10 backdrop-blur-sm px-4 py-1.5 text-xs font-semibold tracking-widest text-white uppercase">
+                <span>YOUTH-FOCUSED HEALTHCARE</span>
+              </div>
+              <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm px-4 py-1.5 text-xs font-semibold tracking-widest text-white/80 uppercase">
+                <span>NPO Reg: 334-370-NPO</span>
+              </div>
             </div>
             
             <div className="flex flex-col gap-2">
@@ -81,7 +86,7 @@ export default function Home() {
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 divide-x divide-white/10">
             <div className="flex flex-col items-center justify-center text-center px-4">
-              <span className="text-4xl md:text-5xl font-serif font-bold mb-2">15,000+</span>
+              <span className="text-4xl md:text-5xl font-serif font-bold mb-2">21,000+</span>
               <span className="text-sm text-white/70 uppercase tracking-widest font-medium">Youth served annually</span>
             </div>
             <div className="flex flex-col items-center justify-center text-center px-4">
