@@ -1,5 +1,5 @@
 import donationPacks from "@assets/aa1_1780420276262.jpeg";
-import communityEvent from "@assets/aa2_1780420276264.jpeg";
+import communityEvent from "@assets/WhatsApp_Image_2026-06-02_at_20.00.00_1780423906247.jpeg";
 import { BookOpen, Users, Handshake, Package, ShieldCheck, MapPin, FileText, Calendar, Globe, Target, Banknote } from "lucide-react";
 
 const scholarPrograms = [
